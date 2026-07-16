@@ -1,0 +1,5 @@
+{
+    "SERVER_IP": "127.0.0.1",
+    "SERVER_PORT": 4444,
+    "ENCRYPTION_KEY": "my_secret_key_1234567890123456"
+}
